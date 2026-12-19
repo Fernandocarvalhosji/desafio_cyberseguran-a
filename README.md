@@ -68,7 +68,7 @@ Descrição técnica: Execução de ataque de força bruta com paralelismo (-t 6
 
 - Impacto potencial: Um invasor pode acessar o sistema de arquivos exposto pelo FTP, exfiltrar dados sensíveis, realizar upload de arquivos maliciosos (como webshells ou payloads) e, em cenários combinados com outras falhas ou permissões inadequadas, escalar privilégios ou pivotar na rede.
 
-** Recomendação: **
+**Recomendação:**
 
 - Remover ou alterar imediatamente credenciais padrão/fracas (ex.: msfadmin) e impor política de senhas fortes.
 
@@ -83,7 +83,7 @@ Descrição técnica: Execução de ataque de força bruta com paralelismo (-t 6
 
 **Alvo:** Metasploitable 2 ((http://192.168.56.101/dvwa/), porta 80/tcp).
 
-** Wordlists utilizadas: ** users.txt e pass.txt (mesmas listas da etapa de FTP).
+**Wordlists utilizadas:** users.txt e pass.txt (mesmas listas da etapa de FTP).
 
 Comando registrado:
 ```
@@ -93,7 +93,7 @@ medusa -h 192.168.56.101 -U users.txt -P pass.txt -M http -m PAGE:'/dvwa/login.p
 
 - Impacto potencial: Caso a autenticação por formulário aceite tentativas repetidas sem bloqueio, um atacante pode obter acesso ao painel da aplicação, ler dados internos ou explorar funcionalidades autenticadas (como upload de arquivos ou injeções).
 
-** Recomendação: **
+**Recomendação:**
 
 - Implementar bloqueio progressivo, rate limiting ou CAPTCHA após falhas consecutivas de login.
 
@@ -122,7 +122,7 @@ Descrição técnica: Execução do utilitário enum4linux com a flag -a (enumer
 
 - Impacto potencial: A exposição de nomes de usuários, grupos e compartilhamentos reduz o espaço de tentativa e erro para ataques de credential stuffing, força bruta direcionada (SSH/FTP/SMB) ou acesso indevido a arquivos em diretórios compartilhados.
 
-** Recomendação: **
+**Recomendação:**
 
 - Desabilitar sessões nulas (null session) e restringir consultas RPC/SMB anônimas na configuração do Samba (smb.conf).
 
@@ -157,7 +157,7 @@ Descrição técnica: Execução de teste de autenticação em lote contra o mó
 
 - Impacto potencial: Possibilidade de autenticação em sessões SMB, acesso a compartilhamentos habilitados para a conta, leitura ou modificação de arquivos e eventual movimentação lateral ou execução remota em cenários com configurações permissivas.
 
-** Recomendação: **
+**Recomendação:**
 
 - Substituir imediatamente a credencial msfadmin por senha forte e única por serviço/conta.
 
