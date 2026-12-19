@@ -33,7 +33,7 @@ imagem 1
 
 Comando registrado: 
 ```
-nmap -sV -p 21,22,44,80,139,445 192.168.56.101 (conferir uso de -p minúsculo na evidência original).
+nmap -sV -p 21,22,44,80,139,445 192.168.56.101.
 ```
 - Descrição técnica: Detecção de versões sobre o conjunto de portas avaliado. Foram identificados serviços FTP (21), SSH (22), HTTP (80), NetBIOS/SMB (139) e SMB (445) abertos; a porta 44/tcp (NetBIOS/referência anotada) constou fechada.
 
